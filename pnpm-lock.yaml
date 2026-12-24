@@ -3212,8 +3212,8 @@ packages:
     resolution: {integrity: sha512-8y/eV9QQZCiyn1SprXSrCmqJN0yNRATe+PO8ztwqrvrbdRLA3eYJF0yaR0YayLWkMbsQSKWS9N2gPcGEc4UsZg==}
     engines: {node: '>=0.10.0'}
 
-  markdown-it@14.3.4:
-    resolution: {integrity: sha512-vUEFS8bf/dNIJm63whqq0fMbyOBtNkzyaph7AGs3TD5Mv7NHxWNw6FnG7lpHozWUVlG4gHKnZSI9ldUPDaDPHw==}
+  markdown-it@14.4.0:
+    resolution: {integrity: sha512-OXJxMvzdiUryreoW6HTXFQ2olQTn9lVt5QiPsBOa6OC/VTzvD6DWZDOHliyLBcWodVFLLt1b59mfkSkJaPD/nQ==}
     hasBin: true
 
   markdown-table@3.0.4:
@@ -7245,7 +7245,7 @@ snapshots:
 
   map-cache@0.2.2: {}
 
-  markdown-it@14.3.4:
+  markdown-it@14.4.0:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
@@ -8711,7 +8711,7 @@ snapshots:
     dependencies:
       '@gerrit0/mini-shiki': 3.23.0
       lunr: 2.3.9
-      markdown-it: 14.3.4
+      markdown-it: 14.4.0
       minimatch: 10.2.6
       typescript: 6.0.3
       yaml: 2.9.1

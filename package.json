@@ -25,7 +25,7 @@
     "enquirer": "^2.4.1",
     "husky": "^9.1.7",
     "plop": "^4.0.5",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "turbo": "^2.11.18",
     "turborepo-template-upgrade": "^0.8.0",
     "typedoc": "^0.28.20",
